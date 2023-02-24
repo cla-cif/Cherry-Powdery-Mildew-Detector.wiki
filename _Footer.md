@@ -1,0 +1,1 @@
+[Cherry Powdery Mildew Detector against a white background](https://github.com/cla-cif/Cherry-Powdery-Mildew-Detector/blob/main/readme_images/banner.jpg)
