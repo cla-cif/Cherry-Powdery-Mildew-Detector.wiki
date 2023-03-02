@@ -1,10 +1,14 @@
 ## Business Case Assessment
 
 1. What are the business requirements?
-* The client is interested in conducting a study to visually differentiate a cherry leaf that is healthy from one that contains powdery mildew.
-* The client is interested in predicting if a cherry leaf is healthy or contains powdery mildew.
+ * The client is interested in conducting a study to visually differentiate a cherry leaf that is healthy from one that contains powdery mildew.
+ * The client is interested in predicting if a cherry leaf is healthy or contains powdery mildew.
+ * The client is interested in obtaining a prediction report of the examined leaves.
+
 2. Is there any business requirement that can be answered with conventional data analysis?
-* Yes, we can use conventional data analysis to conduct a study to visually differentiate a cherry leaf that is healthy from one that contains powdery mildew.
+ * Yes, we can use conventional data analysis to conduct a study to visually differentiate a cherry leaf that is healthy from one that contains powdery mildew. </br>
+The model is required to assign to a cherry leaf one of the two categories: healthy/infected, which makes it a classification problem. It could be seen as a binary classification (healthy vs NOT healthy) or as a multiclass classification where each output is assigned one and only one label from more than two classes (just two in our case: healthy vs infected).
+
 3. Does the client need a dashboard or an API endpoint?
 * The client needs a dashboard.
 4. What does the client consider as a successful project outcome?
