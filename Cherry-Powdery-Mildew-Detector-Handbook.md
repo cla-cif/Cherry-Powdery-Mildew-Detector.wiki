@@ -54,16 +54,16 @@ The study includes an analysis on:
 
 ### Business Requirement 2
 * Develop an ML system that is capable of predicting whether a cherry leaf is healthy or contains powdery mildew using a Neural Networks to map the relationships between the features and the labels.
-* You will notice when exploring the dataset that the images are 256 pixels × 256 pixels. When defining your image shape to load the images to memory for training the model, you may choose 256 × 256 as your image shape. However, that will lead to a trained model that will likely be larger than 100Mb. This is fine as long as the model meets the project requirement, the caveat is that you may need to use Git LFS (Large File Storage) to push files larger than 100Mb to GitHub. As a result, we suggest you consider using an image shape that is smaller, like 100 × 100 or 50 × 50, with the expectation that the model would still meet the performance requirement and will be smaller than 100Mb for a smoother push to GitHub.
+* Take into consideration GitHub and Heroku file size restrictions before push to GitHub and Deploy on Heroku. GitHub needs Git LFS (Large File Storage) to push files larger than 100Mb, Heroku maximum slug size is 500Mb. 
 
 ### Dashboard Expectations
-Your dashboard should contain:
+The dashboard contains:
 
 * A project summary page, showing the project dataset summary and the client's requirements.
 * A page listing your findings related to a study to visually differentiate a cherry leaf that is healthy from one that contains powdery mildew
 * A page containing:
   * A link to download a set of cherry leaf images for live prediction (you may use the Kaggle repository that was provided to you).
   * A User Interface with a file uploader widget. The user should have the capacity to upload multiple images. For each image, it will display the image and a prediction statement, indicating if a cherry leaf is healthy or contains powdery mildew and the probability associated with this statement.
-A table with the image name and prediction results, and a download button to download the table.
-A page indicating your project hypothesis and how you validated it across the project.
-A technical page displaying your model performance.
+* A table with the image name and prediction results, and a download button to download the table.
+* A page indicating your project hypothesis and how you validated it across the project.
+* A technical page displaying your model performance.
